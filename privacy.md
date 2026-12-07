@@ -1,6 +1,6 @@
 # Privacy Policy - KingBot
 
-**Last updated:** 29-05-2026
+**Effective date of this update:** 07/12/2026
 
 KingBot is a Discord bot created to help players of *Kingshot* with calculators, account tools, community access management, alerts, kingdom tracking, KVK tools, and gift code features.
 
@@ -13,6 +13,11 @@ KingBot may store the following data:
 - **Channel ID / role ID / message ID** when needed for alerts, configuration, published messages, or role management
 - **Language preference (FR/EN)** used for translations and messages in Discord
 - **Guild membership state** for the official KingBot Community server when required to unlock specific features
+
+### Usage statistics
+KingBot records the day, the feature or type of interaction, and the total number of interactions received, such as commands or menu button clicks. These counters store no Discord usernames or user IDs. KingBot’s admin views show usage totals by day, week, and month.
+
+Usage records collected before this update may contain Discord usernames, user IDs, and interaction dates. KingBot retains those earlier records and displays only totals in the usage views.
 
 ### Kingshot-related data provided by the user
 - **Kingshot Player IDs**:
@@ -65,6 +70,7 @@ We use the data to:
 - Provide kingdom information, KVK history, rankings, and stage estimates
 - Provide support through the ticket system and respond to requests
 - Allow server-related configuration
+- Understand how often features are used and improve KingBot
 - Remove extra Kingshot IDs when a user no longer meets the conditions required to keep them
 
 ## 3) Data sharing
@@ -83,6 +89,8 @@ We keep data only as long as needed to provide the service:
 - **Extra IDs (`farm2` / `farm3`)**: may be removed automatically if the user leaves the official KingBot Community server and does not return within the configured delay
 - **Tickets**: stored to handle support requests and history, then removed when no longer needed
 - **Guild ID / channel ID / role ID / alert configuration**: stored only as long as needed for the related server features
+- KingBot retains aggregated usage totals without automatic expiration.
+- KingBot currently retains earlier usage records linked to Discord accounts without automatic expiration. You can request deletion of the records linked to your account through the ticket system.
 
 You can request deletion anytime via the ticket system.
 
@@ -106,7 +114,7 @@ Support and privacy requests are handled **via the bot's ticket system**.
 
 # Politique de confidentialité - KingBot
 
-**Dernière mise à jour :** 29-05-2026
+**Date d’effet de cette mise à jour :** 07/12/2026
 
 KingBot est un bot Discord conçu pour aider les joueurs de *Kingshot* avec des calculateurs, des outils de compte, la gestion d’accès communautaire, les alertes, le suivi des royaumes, les outils KVK et les codes cadeaux.
 
@@ -119,6 +127,11 @@ KingBot peut stocker les données suivantes :
 - **Channel ID / role ID / message ID** lorsque cela est nécessaire pour les alertes, la configuration, les messages publiés ou la gestion des rôles
 - **Langue (FR/EN)** utilisée pour les traductions et les messages dans Discord
 - **État d’appartenance au serveur** pour le serveur officiel KingBot Community lorsque certaines fonctionnalités en dépendent
+
+### Statistiques d’utilisation
+KingBot enregistre le jour, la fonctionnalité ou le type d’interaction, ainsi que le nombre total d’interactions reçues, par exemple des commandes ou des clics sur un bouton du menu. Ces compteurs ne stockent ni nom d’utilisateur ni identifiant Discord. Les vues d’administration de KingBot affichent les totaux d’utilisation par jour, semaine et mois.
+
+Les données d’utilisation collectées avant cette mise à jour peuvent contenir des noms d’utilisateur Discord, des identifiants Discord et des dates d’interaction. KingBot conserve ces anciens enregistrements et affiche uniquement les totaux dans les vues d’utilisation.
 
 ### Données Kingshot fournies par l’utilisateur
 - **IDs joueur Kingshot** :
@@ -171,6 +184,7 @@ Ces données servent à :
 - fournir des informations sur les royaumes, l’historique KVK, les classements et les estimations d’étapes
 - assurer le support via le système de tickets
 - permettre la configuration liée aux serveurs
+- mesurer l’utilisation des fonctionnalités et améliorer KingBot
 - supprimer les IDs Kingshot supplémentaires lorsqu’un utilisateur ne remplit plus les conditions nécessaires pour les conserver
 
 ## 3) Partage des données
@@ -189,6 +203,8 @@ Les données sont conservées uniquement le temps nécessaire :
 - **IDs supplémentaires (`farm2` / `farm3`)** : peuvent être supprimés automatiquement si l’utilisateur quitte le serveur officiel KingBot Community et ne revient pas dans le délai configuré
 - **tickets** : le temps de traiter la demande et conserver un historique utile, puis suppression lorsque ce n’est plus nécessaire
 - **Guild ID / channel ID / role ID / configuration d’alertes** : uniquement le temps nécessaire aux fonctionnalités concernées
+- KingBot conserve les totaux d’utilisation agrégés sans expiration automatique.
+- KingBot conserve actuellement les anciens enregistrements d’utilisation liés à des comptes Discord sans expiration automatique. Tu peux demander la suppression des enregistrements liés à ton compte via le système de ticket.
 
 Tu peux demander la suppression à tout moment via le système de ticket.
 
